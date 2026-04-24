@@ -1,0 +1,15 @@
+-- 1 Zadanie
+SELECT wzor, cena FROM tatuaze WHERE cena > 100 ORDER BY cena DESC;
+
+-- 2 Zadanie
+SELECT kolor, COUNT(style_id) FROM tatuaze
+GROUP by kolor
+
+--3 Zadanie
+SELECT tatuaze.wzor, style.nazwa
+FROM tatuaze
+JOIN style ON tatuaze.style_id= style_id
+WHERE tatuaze.kolor = 'zielony';
+
+--4 Zadanie
+UPDATE tatuaze SET cena = cena *1.10 WHERE kolor = 'czerwony';

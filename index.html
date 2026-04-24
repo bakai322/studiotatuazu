@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Studio Tatuażu</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    
+    <div id="lewy">
+        <img src="logo.png" alt="Logo Studio Tatuażu" id="logo">
+        <hr>
+        <h3>Dodaj wzór</h3>
+        <form id="formularz">
+            <label>Wzór:</label><br>
+            <input type="text" id="nazwa"><br>
+            
+            <label>Wybierz plik:</label><br>
+            <input type="file" id="plik"><br>
+            
+            <label>Kolor:</label><br>
+            <select id="kolor">
+                <option value="Czarny">Czarny</option>
+                <option value="Kolorowy">Kolorowy</option>
+            </select><br>
+            
+            <button type="button" onclick="dodaj()">Dodaj wzór</button>
+        </form>
+    </div>
+
+    <div id="prawy">
+        <h2>Studio Tatuażu</h2>
+        <div id="galeria">
+            <h3>Galeria</h3>
+            <div class="widok">
+                <img src="smok.png" id="glowny" alt="wybrany tatuaz">
+            </div>
+            <div class="miniatury">
+                <img src="koliber.png" onclick="zmien('koliber.png')" alt="koliber">
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="skrypt.js"></script>
+</body>
+</html>
